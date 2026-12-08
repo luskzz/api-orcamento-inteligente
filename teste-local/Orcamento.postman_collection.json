@@ -1,0 +1,114 @@
+{
+  "info": {
+    "name": "API de Orçamento Inteligente",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "Registrar receita",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/orcamento/lancamentos",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tipo\": \"RECEITA\",\n  \"descricao\": \"Salário\",\n  \"valor\": 2500\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Registrar despesa",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/orcamento/lancamentos",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tipo\": \"DESPESA\",\n  \"descricao\": \"Mercado\",\n  \"valor\": 150.5\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Consultar lançamentos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/orcamento/lancamentos"
+      }
+    },
+    {
+      "name": "Consultar resumo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/orcamento/resumo"
+      }
+    },
+    {
+      "name": "Assistente - texto (perfil ia)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/assistente/texto",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"texto\": \"Qual é meu saldo?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Assistente - voz (perfil ia)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/api/assistente/voz",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "audio",
+              "type": "file",
+              "src": []
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
