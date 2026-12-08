@@ -169,4 +169,4 @@ Projeto de estudo para uso local (sem autenticação). Não realiza transferênc
 - [Spring AI — Transcrição](https://docs.spring.io/spring-ai/reference/1.0/api/audio/transcriptions/openai-transcriptions.html)
 - [Spring AI — Síntese de voz](https://docs.spring.io/spring-ai/reference/1.0/api/audio/speech/openai-speech.html)
 
-Lucas Santos Alves — estudante de Análise e Desenvolvimento de Sistemas. Projeto de estudo com apoio de IA.
+Lucas Santos — estudante de Análise e Desenvolvimento de Sistemas. Projeto de estudo com apoio de IA.
